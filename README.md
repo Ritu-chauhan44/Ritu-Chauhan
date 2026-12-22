@@ -79,4 +79,4 @@ A data analytics project focused on exploring employee-related data to identify 
 
 I'm always eager to learn, collaborate, and connect with people interested in Data Analytics, Python, and technology.
 
-💻 **GitHub:** [Ritu-chauhan44](https://github.com/Ritu-ch
+💻 **GitHub:** [Ritu-chauhan44](https://github.com/Ritu-chauhan
