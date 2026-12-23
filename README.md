@@ -3,8 +3,6 @@
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=6AD3F7&center=true&vCenter=true&width=600&lines=Learning+%7C+Analyzing+%7C+Building+%F0%9F%9A%80;Turning+Raw+Data+into+Insights+%F0%9F%93%8A" alt="Typing text"/>
   <br/>
-  <img src="banner.svg" width="100%" alt="Ritu Chauhan with two playing pandas"/>
-  <br/>
   <img src="https://komarev.com/ghpvc/?username=Ritu-chauhan44&style=for-the-badge&color=6AD3F7&label=VISITORS"/>
   <a href="https://ritu-chauhan44.github.io/Ritu-chauhan44/"><img src="https://img.shields.io/badge/3D_Page-Visit-ff4f8b?style=for-the-badge"/></a>
 </div>
@@ -53,10 +51,3 @@ Employee data cleaned and turned into summaries and insights.
   <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ritu-chauhan44&theme=tokyo-night&hide_border=true"/>
 </div>
 
-## 🐍 Contribution Snake
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Ritu-chauhan44/Ritu-chauhan44/output/snake.svg" alt="Contribution snake"/>
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/>
