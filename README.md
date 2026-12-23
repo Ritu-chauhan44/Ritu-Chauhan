@@ -16,6 +16,12 @@ education : B.Sc. (3rd Year)
 learning  : SQL, Power BI, Pandas, NumPy
 goal      : Data Analyst internship
 ```
+- 📊 I'm passionate about Data Analytics and Data Visualization.
+- 📈 I'm building practical projects using Microsoft Excel and data analysis techniques.
+- 🐍 I'm learning Python programming and strengthening my problem-solving skills.
+- 💡 I enjoy exploring datasets, identifying patterns, and turning raw data into meaningful insights.
+- 🚀 My goal is to develop industry-relevant skills and start my career as a Data Analyst.
+
 
 ## 🛠️ Tech Stack
 
@@ -42,6 +48,15 @@ Employee data cleaned and turned into summaries and insights.
 </td>
 </tr>
 </table>
+
+## 🎯 My Current Goals
+
+- 🌱 Improve my Python programming skills
+- 📊 Build professional Excel dashboards
+- 📚 Learn SQL and Power BI
+- 🔍 Strengthen my analytical and problem-solving abilities
+- 🚀 Build and publish practical projects on GitHub
+- 💼 Prepare for Data Analyst internships and entry-level opportunities
 
 ## 📈 GitHub Stats
 
